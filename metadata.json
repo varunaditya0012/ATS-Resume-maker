@@ -1,0 +1,7 @@
+{
+  "name": "ATS Resume Suite & Career Hub",
+  "description": "10 ATS-optimized software engineering resumes tailored across specializations, sectors, and seniorities, with automated rating, cover letters, and interview preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
